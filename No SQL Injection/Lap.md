@@ -1,10 +1,10 @@
-<H1 style="color:Red;text-align: center">LAP OS</H1>
+<H1 style="color:Red;text-align: center">LAP NO SQL</H1>
 
 ## 📑 MỤC LỤC
 - [1. Detecting NoSQL](#1-detecting-nosql)
-- [2. NoSQL operator](#2-nosql-operator)
+- [2.](#2)
 - [3. NoSQL Injection to extract data](#3-nosql-to-extract-data)
-
+- [4.](#4-)
 ## **1. Detecting NoSQL**
 Giả sử code phía server:
 ```js
@@ -73,7 +73,7 @@ user=<@urlencode>administrator'&&this.password.length==8&&'1'=='1</@urlencode>
 user=administrator'%26%26this.password[$0$] == '$a$' %26%26'1'=='1 
 ```
 <p align="center">
-  <img src="./image/bolean.png" width="600">
+  <img src="./image/mk.png" width="600">
 </p>
 
 ## **4. Operator injection to extract fields**
